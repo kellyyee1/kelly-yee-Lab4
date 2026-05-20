@@ -1,0 +1,7 @@
+COMP 157 Design and Analysis of Algorithms
+COMP 159 Computer Game Technologies
+COMP 162 Data Analytics Programming
+COMP 253 Virtual Reality
+COMP 270 Secure Software Systems
+COMP 293A Human/Brain Machine Interface
+COMP 264 Storytelling and Visualization
